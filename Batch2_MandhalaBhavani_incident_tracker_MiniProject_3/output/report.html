@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Incident Auto-Triage Report</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #eef3f9;
+            color: #001f4d;
+            font-size: 14px;
+        }
+        .header {
+            background: #173c6d;
+            color: #ffffff;
+            padding: 24px 28px 22px;
+        }
+        h1 {
+            margin: 0 0 4px;
+            font-size: 28px;
+            line-height: 1.2;
+        }
+        .header p {
+            margin: 0;
+            font-weight: bold;
+        }
+        .page {
+            padding: 22px 23px 0;
+        }
+        .section {
+            background: #ffffff;
+            border: 1px solid #d5e0ec;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            padding: 18px 20px;
+        }
+        h2 {
+            margin: 0 0 16px;
+            font-size: 16px;
+        }
+        h3 {
+            margin: 18px 0 10px;
+            font-size: 16px;
+        }
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+        }
+        .card {
+            width: 137px;
+            min-height: 83px;
+            border: 1px solid #d7e1ee;
+            border-radius: 7px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: #fbfcff;
+        }
+        .card-number {
+            font-size: 30px;
+            line-height: 1;
+            font-weight: bold;
+            color: #173c6d;
+            margin-bottom: 8px;
+        }
+        .card-critical {
+            color: #d52828;
+        }
+        .card-high {
+            color: #eb5a16;
+        }
+        .card-security {
+            color: #6759ff;
+        }
+        .card-label {
+            color: #334b68;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            padding: 11px 12px;
+            text-align: left;
+            vertical-align: middle;
+            border-bottom: 1px solid #e3eaf3;
+        }
+        th {
+            background: #173c6d;
+            color: #ffffff;
+            font-size: 14px;
+        }
+        .dot {
+            width: 9px;
+            height: 9px;
+            display: inline-block;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .dot.network {
+            background: #3168d8;
+        }
+        .dot.security {
+            background: #f0a11c;
+        }
+        .dot.app {
+            background: #16a05d;
+        }
+        .severity-badge {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 4px 10px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+        .severity-badge.critical {
+            background: #ffdfe3;
+            color: #c90016;
+        }
+        .severity-badge.high {
+            background: #ffe9d1;
+            color: #e05a00;
+        }
+        .severity-badge.medium {
+            background: #fff4cc;
+            color: #856300;
+        }
+        .severity-badge.low {
+            background: #dff5e8;
+            color: #047857;
+        }
+        .ticket {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 5px 9px;
+            margin: 0 7px 5px 0;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .ticket-ok {
+            background: #c9f8dd;
+            color: #006d36;
+        }
+        .footer {
+            text-align: center;
+            color: #8aa0bf;
+            padding: 26px 0 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>IT Incident Auto-Triage Report</h1>
+        <p>Total Incidents: 12</p>
+    </div>
+    <main class="page">
+        <section class="section">
+            <h2>Summary</h2>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-number">12</div>
+                    <div class="card-label">Total incidents</div>
+                </div>
+                <div class="card">
+                    <div class="card-number card-critical">3</div>
+                    <div class="card-label">Critical</div>
+                </div>
+                <div class="card">
+                    <div class="card-number card-high">3</div>
+                    <div class="card-label">High</div>
+                </div>
+                <div class="card">
+                    <div class="card-number card-security">4</div>
+                    <div class="card-label">Security threats</div>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <h2>Incident Detail</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Severity</th>
+                        <th>Type</th>
+                        <th>Team</th>
+                        <th>Timestamp</th>
+                        <th>Tickets</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>INC001</td><td><span class="dot network"></span>Database connection timeout on prod-db-01 </td><td><span class="severity-badge critical">CRITICAL</span></td><td>network</td><td>Network Operations</td><td>2026-04-29 08:00</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-001</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-001</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-001</span></td></tr><tr><td>INC004</td><td><span class="dot network"></span>Network switch offline in DC rack B</td><td><span class="severity-badge critical">CRITICAL</span></td><td>network</td><td>Network Operations</td><td>2026-04-29 08:15</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-004</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-004</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-004</span></td></tr><tr><td>INC005</td><td><span class="dot security"></span>Ransomware signature detected on workstation</td><td><span class="severity-badge critical">CRITICAL</span></td><td>security</td><td>Security Operations</td><td>2026-04-29 08:20</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-005</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-005</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-005</span></td></tr><tr><td>INC002</td><td><span class="dot security"></span>Suspicious login attempts from unknown IP</td><td><span class="severity-badge high">HIGH</span></td><td>security</td><td>Security Operations</td><td>2026-04-29 08:05</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-002</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-002</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-002</span></td></tr><tr><td>INC003</td><td><span class="dot app"></span>Checkout service returning NullPointerException</td><td><span class="severity-badge high">HIGH</span></td><td>app</td><td>Application Support</td><td>2026-04-29 08:10</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-003</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-003</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-003</span></td></tr><tr><td>INC006</td><td><span class="dot app"></span>Payment gateway timeout - Stripe API 503</td><td><span class="severity-badge high">HIGH</span></td><td>app</td><td>Application Support</td><td>2026-04-29 08:25</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-006</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-006</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-006</span></td></tr><tr><td>INC007</td><td><span class="dot network"></span>Intermittent packet loss on VLAN 30</td><td><span class="severity-badge medium">MEDIUM</span></td><td>network</td><td>Network Operations</td><td>2026-04-29 08:30</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-007</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-007</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-007</span></td></tr><tr><td>INC008</td><td><span class="dot security"></span>Phishing email reported by 3 employees</td><td><span class="severity-badge medium">MEDIUM</span></td><td>security</td><td>Security Operations</td><td>2026-04-29 08:35</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-008</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-008</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-008</span></td></tr><tr><td>INC009</td><td><span class="dot app"></span>API response slow - P95 latency 4.2s</td><td><span class="severity-badge medium">MEDIUM</span></td><td>app</td><td>Application Support</td><td>2026-04-29 08:40</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-009</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-009</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-009</span></td></tr><tr><td>INC012</td><td><span class="dot network"></span>DNS resolution intermittent on 10.2.0.0/16</td><td><span class="severity-badge medium">MEDIUM</span></td><td>network</td><td>Network Operations</td><td>2026-04-29 08:55</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-012</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-012</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-012</span></td></tr><tr><td>INC010</td><td><span class="dot app"></span>Scheduled job failed - non-production env</td><td><span class="severity-badge low">LOW</span></td><td>app</td><td>Application Support</td><td>2026-04-29 08:45</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-010</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-010</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-010</span></td></tr><tr><td>INC011</td><td><span class="dot security"></span>Minor firewall rule misconfiguration found</td><td><span class="severity-badge low">LOW</span></td><td>security</td><td>Security Operations</td><td>2026-04-29 08:50</td><td><span class="ticket ticket-ok">SNOW: MOCK-SNOW-011</span><span class="ticket ticket-ok">JIRA: MOCK-JIRA-011</span><span class="ticket ticket-ok">AZURE: MOCK-AZURE-011</span></td></tr>
+                </tbody>
+            </table>
+        </section>
+        <div class="footer">IT Incident Auto-Triage &amp; Tracker - Mini Project 3</div>
+    </main>
+</body>
+</html>

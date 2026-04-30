@@ -1,0 +1,206 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout on prod-db-01 ",
+    "description": "Production database host prod-db-01 is unreachable over TCP from 192.168.1.45 and firewall logs show dropped packets.",
+    "reported_by": "anita.rao@example.com",
+    "timestamp": "2026-04-29T08:00:00+00:00",
+    "assigned_team": "Network Operations",
+    "severity": "critical",
+    "type": "NetworkIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-001",
+      "jira": "MOCK-JIRA-001",
+      "azure": "MOCK-AZURE-001"
+    },
+    "affected_host": "prod-db-01",
+    "protocol": "TCP"
+  },
+  {
+    "id": "INC004",
+    "title": "Network switch offline in DC rack B",
+    "description": "Core switch in rack B is down and VLAN 20 devices cannot reach the gateway.",
+    "reported_by": "suresh.iyer@example.com",
+    "timestamp": "2026-04-29T08:15:00+00:00",
+    "assigned_team": "Network Operations",
+    "severity": "critical",
+    "type": "NetworkIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-004",
+      "jira": "MOCK-JIRA-004",
+      "azure": "MOCK-AZURE-004"
+    },
+    "affected_host": "",
+    "protocol": ""
+  },
+  {
+    "id": "INC005",
+    "title": "Ransomware signature detected on workstation",
+    "description": "Ransomware pattern detected on workstation WS-44 in the production sales subnet.",
+    "reported_by": "latha.krishnan@example.com",
+    "timestamp": "2026-04-29T08:20:00+00:00",
+    "assigned_team": "Security Operations",
+    "severity": "critical",
+    "type": "SecurityIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-005",
+      "jira": "MOCK-JIRA-005",
+      "azure": "MOCK-AZURE-005"
+    },
+    "threat_type": "ransomware",
+    "source_ip": ""
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempts from unknown IP",
+    "description": "Multiple failing login attempts from unknown IP 203.0.113.22 show brute-force behavior on the VPN portal.",
+    "reported_by": "rahul.menon@example.com",
+    "timestamp": "2026-04-29T08:05:00+00:00",
+    "assigned_team": "Security Operations",
+    "severity": "high",
+    "type": "SecurityIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-002",
+      "jira": "MOCK-JIRA-002",
+      "azure": "MOCK-AZURE-002"
+    },
+    "threat_type": "brute-force",
+    "source_ip": "203.0.113.22"
+  },
+  {
+    "id": "INC003",
+    "title": "Checkout service returning NullPointerException",
+    "description": "Checkout app logs show NullPointerException and HTTP-500 during payment flow, causing failing transactions.",
+    "reported_by": "meera.nair@example.com",
+    "timestamp": "2026-04-29T08:10:00+00:00",
+    "assigned_team": "Application Support",
+    "severity": "high",
+    "type": "AppIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-003",
+      "jira": "MOCK-JIRA-003",
+      "azure": "MOCK-AZURE-003"
+    },
+    "app_name": "Checkout service",
+    "error_code": "NullPointerException"
+  },
+  {
+    "id": "INC006",
+    "title": "Payment gateway timeout - Stripe API 503",
+    "description": "Payment app gets HTTP-503 from Stripe API and timeout errors during checkout.",
+    "reported_by": "arjun.sen@example.com",
+    "timestamp": "2026-04-29T08:25:00+00:00",
+    "assigned_team": "Application Support",
+    "severity": "high",
+    "type": "AppIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-006",
+      "jira": "MOCK-JIRA-006",
+      "azure": "MOCK-AZURE-006"
+    },
+    "app_name": "Payment gateway",
+    "error_code": "HTTP-503"
+  },
+  {
+    "id": "INC007",
+    "title": "Intermittent packet loss on VLAN 30",
+    "description": "UDP health checks show intermittent packet loss on VLAN 30 for warehouse scanners.",
+    "reported_by": "neha.kapoor@example.com",
+    "timestamp": "2026-04-29T08:30:00+00:00",
+    "assigned_team": "Network Operations",
+    "severity": "medium",
+    "type": "NetworkIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-007",
+      "jira": "MOCK-JIRA-007",
+      "azure": "MOCK-AZURE-007"
+    },
+    "affected_host": "",
+    "protocol": "UDP"
+  },
+  {
+    "id": "INC008",
+    "title": "Phishing email reported by 3 employees",
+    "description": "Employees forwarded a phishing email sample and the mail gateway raised a warning only.",
+    "reported_by": "vikram.desai@example.com",
+    "timestamp": "2026-04-29T08:35:00+00:00",
+    "assigned_team": "Security Operations",
+    "severity": "medium",
+    "type": "SecurityIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-008",
+      "jira": "MOCK-JIRA-008",
+      "azure": "MOCK-AZURE-008"
+    },
+    "threat_type": "phishing",
+    "source_ip": ""
+  },
+  {
+    "id": "INC009",
+    "title": "API response slow - P95 latency 4.2s",
+    "description": "Order app API response is slow with degraded P95 latency after the latest release and error code LAT-095 was logged.",
+    "reported_by": "divya.shah@example.com",
+    "timestamp": "2026-04-29T08:40:00+00:00",
+    "assigned_team": "Application Support",
+    "severity": "medium",
+    "type": "AppIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-009",
+      "jira": "MOCK-JIRA-009",
+      "azure": "MOCK-AZURE-009"
+    },
+    "app_name": "Order app",
+    "error_code": "error code"
+  },
+  {
+    "id": "INC012",
+    "title": "DNS resolution intermittent on 10.2.0.0/16",
+    "description": "DNS queries are intermittent for clients in VLAN 40 using UDP resolvers.",
+    "reported_by": "manoj.varma@example.com",
+    "timestamp": "2026-04-29T08:55:00+00:00",
+    "assigned_team": "Network Operations",
+    "severity": "medium",
+    "type": "NetworkIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-012",
+      "jira": "MOCK-JIRA-012",
+      "azure": "MOCK-AZURE-012"
+    },
+    "affected_host": "10.2.0.0",
+    "protocol": "UDP"
+  },
+  {
+    "id": "INC010",
+    "title": "Scheduled job failed - non-production env",
+    "description": "Batch app scheduled job failed in the non-production QA environment with error code JOB-104.",
+    "reported_by": "kiran.patel@example.com",
+    "timestamp": "2026-04-29T08:45:00+00:00",
+    "assigned_team": "Application Support",
+    "severity": "low",
+    "type": "AppIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-010",
+      "jira": "MOCK-JIRA-010",
+      "azure": "MOCK-AZURE-010"
+    },
+    "app_name": "Scheduled job",
+    "error_code": "error code"
+  },
+  {
+    "id": "INC011",
+    "title": "Minor firewall rule misconfiguration found",
+    "description": "Unauthorized access was not observed; security team found a firewall rule typo during audit.",
+    "reported_by": "pooja.reddy@example.com",
+    "timestamp": "2026-04-29T08:50:00+00:00",
+    "assigned_team": "Security Operations",
+    "severity": "low",
+    "type": "SecurityIncident",
+    "ticket_ids": {
+      "snow": "MOCK-SNOW-011",
+      "jira": "MOCK-JIRA-011",
+      "azure": "MOCK-AZURE-011"
+    },
+    "threat_type": "unauthorized",
+    "source_ip": ""
+  }
+]
